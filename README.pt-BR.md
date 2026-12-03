@@ -19,6 +19,10 @@ Agrupamos os **167 países** da base em **quatro perfis de necessidade**, a part
 
 *Medianas por perfil.*
 
+![Países por perfil: mortalidade infantil e inflação versus renda](imagens/perfis-paises.png)
+
+*Cada ponto é um país, colorido pelo perfil. O Perfil 1 (vermelho) junta renda baixa e mortalidade infantil alta.*
+
 **Top 10 do Perfil 1 pelo índice de necessidade:** Congo, Nigéria, Serra Leoa, Burundi, Angola, Guiné, Haiti, Mauritânia, Malawi e Timor-Leste.
 
 ## Dados e qualidade
@@ -48,4 +52,4 @@ Python · Pandas · Análise de dados
 
 ## Equipe
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim e Yuri Nicolav · Orientador: Giovani Vieira
+João Pedro Coelho, Kaique Munhoz e Théo Seraphim · Orientador: Giovani Vieira

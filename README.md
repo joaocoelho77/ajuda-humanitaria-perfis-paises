@@ -19,6 +19,10 @@ We grouped the **167 countries** in the dataset into **four need profiles** base
 
 *Medians by profile.*
 
+![Countries by profile: child mortality and inflation versus income](imagens/perfis-paises.png)
+
+*Each dot is a country, colored by profile. Profile 1 (red) combines low income with high child mortality.*
+
 **Top 10 in Profile 1 by need index:** Congo, Nigeria, Sierra Leone, Burundi, Angola, Guinea, Haiti, Mauritania, Malawi and Timor-Leste.
 
 ## Data and quality
@@ -48,4 +52,4 @@ Python · Pandas · Data analysis
 
 ## Team
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim and Yuri Nicolav · Advisor: Giovani Vieira
+João Pedro Coelho, Kaique Munhoz and Théo Seraphim · Advisor: Giovani Vieira
