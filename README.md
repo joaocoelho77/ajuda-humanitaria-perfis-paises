@@ -1,49 +1,51 @@
-# Priorização de ajuda humanitária por perfis de países
+<p align="right"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
-Projeto de **mineração de dados** da disciplina de Mineração de Dados · Ciência de Dados e IA · PUC-SP (set–out 2026).
+# Prioritizing Humanitarian Aid by Country Profiles
 
-Agrupamos os **167 países** da base em **quatro perfis de necessidade**, a partir de quatro indicadores: mortalidade infantil, renda per capita, inflação e extrema pobreza. A recomendação é concentrar o fundo no **Perfil 1**. Dentro dele, um índice de necessidade ordena os países.
+**Data mining** project for the Data Mining course · Data Science & AI · PUC-SP (Sep–Oct 2026).
 
-![Documentação do projeto](imagens/mineracao-documentacao.png)
+We grouped the **167 countries** in the dataset into **four need profiles** based on four indicators: child mortality, income per capita, inflation and extreme poverty. The recommendation is to focus the fund on **Profile 1**. Within it, a need index ranks the countries.
 
-## Resultado
+![Project documentation](imagens/mineracao-documentacao.png)
 
-| Perfil | Países | Mort. infantil | Renda (US$) | Inflação (%) | Extrema pobreza (%) |
+## Results
+
+| Profile | Countries | Child mortality | Income (US$) | Inflation (%) | Extreme poverty (%) |
 |---|---:|---:|---:|---:|---:|
-| 1 – Prioridade crítica | 48 | 88,75 | 1.860 | 9,09 | 55,45 |
-| 2 – Vulnerabilidade moderada | 48 | 20,5 | 9.410 | 4,34 | 32,35 |
-| 3 – Renda média-alta com instabilidade | 25 | 16,6 | 18.000 | 15,6 | 25 |
-| 4 – Baixa necessidade | 46 | 4,5 | 33.200 | 1,1 | 8,15 |
+| 1 – Critical priority | 48 | 88.75 | 1,860 | 9.09 | 55.45 |
+| 2 – Moderate vulnerability | 48 | 20.5 | 9,410 | 4.34 | 32.35 |
+| 3 – Upper-middle income with instability | 25 | 16.6 | 18,000 | 15.6 | 25 |
+| 4 – Low need | 46 | 4.5 | 33,200 | 1.1 | 8.15 |
 
-*Medianas por perfil.*
+*Medians by profile.*
 
-**Top 10 do Perfil 1 pelo índice de necessidade:** Congo, Nigéria, Serra Leoa, Burundi, Angola, Guiné, Haiti, Mauritânia, Malawi e Timor-Leste.
+**Top 10 in Profile 1 by need index:** Congo, Nigeria, Sierra Leone, Burundi, Angola, Guinea, Haiti, Mauritania, Malawi and Timor-Leste.
 
-## Dados e qualidade
+## Data and quality
 
-- Base com 167 países e 17 variáveis numéricas.
-- 11 células com códigos-sentinela (99999 ou 100000) e 9 com valores impossíveis foram convertidas em faltantes (35 células vazias no total).
-- Valores extremos plausíveis foram mantidos, pois correspondem a situações reais.
+- Dataset with 167 countries and 17 numeric variables.
+- 11 cells with sentinel codes (99999 or 100000) and 9 with impossible values were converted to missing (35 empty cells in total).
+- Plausible extreme values were kept, since they reflect real situations.
 
-## Por que esses indicadores
+## Why these indicators
 
-Cobrem dimensões distintas da necessidade: saúde, capacidade econômica, estabilidade de preços e privação material. A mortalidade infantil representa o bloco social, a renda resume o econômico, e a inflação é a variável menos redundante, o que ajuda a identificar países de renda média em crise de preços.
+They cover distinct dimensions of need: health, economic capacity, price stability and material deprivation. Child mortality represents the social block, income summarizes the economic one, and inflation is the least redundant variable, which helps identify middle-income countries in a price crisis.
 
-**Limitação:** mortalidade, renda e pobreza são muito correlacionadas (0,87 a 0,94 em módulo). Nos testes de robustez, trocando o quarto indicador, a estrutura dos grupos se manteve.
+**Limitation:** mortality, income and poverty are highly correlated (0.87 to 0.94 in absolute value). In robustness tests, swapping the fourth indicator, the cluster structure held.
 
-## Estrutura
+## Structure
 
 ```
-dados/       base utilizada
-notebooks/   análise e agrupamento
-docs/        documentação completa (PDF)
-imagens/     imagens do README
+dados/       dataset used
+notebooks/   analysis and clustering
+docs/        full documentation
+imagens/     README images
 ```
 
-## Ferramentas
+## Tools
 
-Python · Pandas · Análise de dados
+Python · Pandas · Data analysis
 
-## Equipe
+## Team
 
-João Pedro Coelho, Kaique Munhoz, Théo Seraphim e Yuri Nicolav · Orientador: Giovani Vieira
+João Pedro Coelho, Kaique Munhoz, Théo Seraphim and Yuri Nicolav · Advisor: Giovani Vieira
